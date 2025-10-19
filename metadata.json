@@ -1,0 +1,7 @@
+{
+  "name": "PTE Core Interactive Simulator",
+  "description": "An interactive practice webpage for all 19 question types of the PTE Core exam, featuring bilingual instructions, example questions, timers, and tips.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
